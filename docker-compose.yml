@@ -1,5 +1,4 @@
-# docker-compose.yaml
-# changez le container_name si besoin, et activez les mots de passe (en prod)
+
 
 services:
    mongodb:
